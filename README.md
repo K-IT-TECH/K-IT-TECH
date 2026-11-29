@@ -137,9 +137,11 @@
 ## 🐍 Contribution Snake
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/K-IT-TECH/K-IT-TECH/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=K-IT-TECH&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </div>
 
 <!--
