@@ -15,7 +15,6 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
 
     steps:
       - name: Generate Pink Snake
@@ -24,10 +23,10 @@ jobs:
           github_user_name: K-IT-TECH
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?palette=github-dark&color_snake=FF69B4&color_dots=161B22,F8BBD0,EF93C4,FF69B4,FF1493
+            dist/github-contribution-grid-snake-pink.svg?palette=github-dark&color_snake=%23FF69B4&color_dots=%23161B22,%23F8BBD0,%23EF93C4,%23FF69B4,%23FF1493
 
-      - name: Deploy to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Deploy Snake
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
