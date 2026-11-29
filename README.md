@@ -1,62 +1,48 @@
-## Hi there 👋
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  GITHUB PROFILE README                     -->
-<!--                    PINK AESTHETIC THEME                     -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-  <!-- Responsive Banner -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[DARK_BANNER_URL]">
-    <source media="(prefers-color-scheme: light)" srcset="[LIGHT_BANNER_URL]">
-    <img src="[LIGHT_BANNER_URL]" width="100%" alt="Profile Banner">
-  </picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=190&section=header&text=Kavin%20RB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%7C%20Full%20Stack%20Learner&descAlignY=60&descSize=16" width="100%" />
 
-  <br><br>
+<h1>Hey there, I'm Kavin RB 👋</h1>
 
-  <!-- Main Title -->
-  <h1>Hey there, I'm [YOUR_NAME] 👋</h1>
+<h3>Web Developer | Full Stack Development Learner</h3>
 
-  <h3> [YOUR_ROLE] | [YOUR_SPECIALIZATION] </h3>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=EF93C4&center=true&vCenter=true&width=650&lines=Building+modern+web+experiences;Learning+and+growing+every+day;Turning+ideas+into+working+projects" />
+</a>
 
-  <!-- Animated Typing -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=[TYPING_TEXT_1];[TYPING_TEXT_2];[TYPING_TEXT_3];[TYPING_TEXT_4]" alt="Typing SVG">
-  </a>
+<br/><br/>
 
-  <br><br>
+<a href="https://github.com/K-IT-TECH?tab=followers">
+<img src="https://img.shields.io/github/followers/K-IT-TECH?style=for-the-badge&logo=github&label=Followers&color=EF93C4&labelColor=181818"/>
+</a>
 
-  <!-- Profile Badges -->
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views">
-  <a href="https://github.com/[YOUR_USERNAME]?tab=followers">
-    <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=181717" alt="Followers">
-  </a>
-  <a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-    <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=FF69B4&labelColor=181717" alt="GitHub Stars">
-  </a>
+<a href="https://github.com/K-IT-TECH?tab=repositories">
+<img src="https://img.shields.io/github/stars/K-IT-TECH?style=for-the-badge&logo=github&label=Stars&color=F8BBD0&labelColor=181818"/>
+</a>
+
+<a href="https://komarev.com/ghpvc/?username=K-IT-TECH">
+<img src="https://komarev.com/ghpvc/?username=K-IT-TECH&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS"/>
+</a>
 
 </div>
 
-<br>
+---
 
-<!-- ═════════════════════════ ABOUT ME ═════════════════════════ -->
-
-<h2 align="center">🌸 About Me</h2>
+## 🌸 About Me
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-### Hey! Nice to meet you.
+### Hi there! Nice to meet you.
 
-- 👨‍💻 I'm **[YOUR_NAME]**, a passionate [YOUR_ROLE].
-- 🌱 Currently learning **[CURRENTLY_LEARNING]**.
-- 💻 Interested in **[YOUR_INTERESTS]**.
-- 🚀 Working on **[CURRENT_PROJECT]**.
-- 🎯 My goal is to **[YOUR_GOAL]**.
-- 🤝 Open to collaborations and exciting opportunities.
-- ⚡ Fun fact: **[YOUR_FUN_FACT]**.
+- 👨‍💻 I'm **Kavin RB**, an Information Technology student.
+- 🌱 Currently learning **Full Stack Development**.
+- 💻 Interested in modern Web Development.
+- 🚀 Building creative and practical web applications.
+- 🎯 Focused on improving my development skills.
+- 🤝 Open to collaborations and internship opportunities.
+- ⚡ Turning ideas into digital experiences.
 
 **"Code. Create. Innovate. Repeat."**
 
@@ -64,223 +50,174 @@
 
 <td width="35%" align="center" valign="middle">
 
-  <img src="[YOUR_PROFILE_GIF_OR_IMAGE_URL]" width="100%" alt="Developer Illustration">
+<img src="https://github.com/K-IT-TECH.png" width="180" alt="GitHub Avatar"/>
 
 </td>
 </tr>
 </table>
 
-<br>
+---
 
-<!-- ═════════════════════════ TECH STACK ═══════════════════════ -->
-
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-### Languages
+### Languages & Web Technologies
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java&theme=dark" alt="Languages">
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite&theme=dark" alt="Frontend">
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,supabase,mongodb,mysql&theme=dark" alt="Backend">
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,postman&theme=dark" alt="Tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+
+### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,firebase&theme=dark"/>
 
 </div>
 
-<br>
+---
 
-<!-- ═════════════════════════ FEATURED PROJECTS ════════════════ -->
-
-<h2 align="center">🚀 Featured Projects</h2>
+## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1_REPO]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1_REPO]&theme=radical&title_color=EF93C4&icon_color=FF69B4&border_color=F8BBD0" alt="Project 1">
+<a href="https://github.com/K-IT-TECH/inx-shield">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=K-IT-TECH&repo=inx-shield&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2_REPO]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2_REPO]&theme=radical&title_color=EF93C4&icon_color=FF69B4&border_color=F8BBD0" alt="Project 2">
+<a href="https://github.com/K-IT-TECH/Assesment-Web">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=K-IT-TECH&repo=Assesment-Web&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
 </a>
 
-<br>
-
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_3_REPO]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_3_REPO]&theme=radical&title_color=EF93C4&icon_color=FF69B4&border_color=F8BBD0" alt="Project 3">
+<a href="https://github.com/K-IT-TECH/campus-pulse">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=K-IT-TECH&repo=campus-pulse&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_4_REPO]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_4_REPO]&theme=radical&title_color=EF93C4&icon_color=FF69B4&border_color=F8BBD0" alt="Project 4">
+<a href="https://github.com/K-IT-TECH/Restaurant_Website">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=K-IT-TECH&repo=Restaurant_Website&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/K-IT-TECH?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-181818?style=for-the-badge&logo=github&logoColor=EF93C4"/>
 </a>
 
 </div>
 
-<br>
+---
 
-<!-- ═════════════════════════ GITHUB STATS ═════════════════════ -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&hide_border=true&count_private=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=151515" alt="GitHub Stats">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=K-IT-TECH&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=151515" alt="Top Languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K-IT-TECH&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"/>
 
-<br><br>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=F8BBD0" alt="GitHub Streak">
+<img width="70%" src="https://streak-stats.demolab.com?user=K-IT-TECH&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=F8BBD0&dates=F8BBD0"/>
 
 </div>
 
-<br>
+---
 
-<!-- ═══════════════════════ ACTIVITY GRAPH ═════════════════════ -->
-
-<h2 align="center">🌷 Contribution Activity</h2>
+## 🌷 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=151515&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=GitHub%20Contribution%20Graph" alt="Contribution Graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=K-IT-TECH&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
 
 </div>
 
-<br>
+---
 
-<!-- ═════════════════════════ CONTRIBUTION SNAKE ══════════════ -->
-
-<h2 align="center">🐍 Contribution Snake</h2>
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%">
+<img src="https://raw.githubusercontent.com/K-IT-TECH/K-IT-TECH/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
 <!--
-  GITHUB ACTION SETUP:
+CREATE: .github/workflows/snake.yml
 
-  1. Create .github/workflows/snake.yml
-  2. Add the following workflow.
-  3. Enable GitHub Actions and run the workflow.
-  4. Make sure the generated output branch is accessible.
+name: Generate Contribution Snake
 
-  File: .github/workflows/snake.yml
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
-  name: Generate Contribution Snake
+permissions:
+  contents: write
 
-  on:
-    schedule:
-      - cron: "0 */12 * * *"
-    workflow_dispatch:
-    push:
-      branches:
-        - main
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: K-IT-TECH
+          outputs: |
+            dist/github-contribution-grid-snake.svg
 
-  permissions:
-    contents: write
-
-  jobs:
-    generate:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Generate Snake
-          uses: Platane/snk@v3
-          with:
-            github_user_name: ${{ github.repository_owner }}
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-              dist/github-contribution-grid-snake-pink.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161B22,#F8BBD0,#EF93C4,#FF69B4,#FF1493
-
-        - name: Deploy Snake
-          uses: crazy-max/ghaction-github-pages@v4
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 -->
 
-<br>
+---
 
-<!-- ═════════════════════════ CONNECT WITH ME ══════════════════ -->
-
-<h2 align="center">💌 Connect With Me</h2>
+## 💌 Connect With Me
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<a href="https://www.linkedin.com/in/rb-kavin-41b714384">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Follow-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X">
+<a href="https://github.com/K-IT-TECH">
+<img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=181818"/>
 </a>
 
-<a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]">
-  <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+<a href="https://x.com/YOUR_X_USERNAME">
+<img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
+<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+<img src="https://img.shields.io/badge/Instagram-Follow-EF93C4?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
+<img src="https://img.shields.io/badge/TikTok-Follow-F8BBD0?style=for-the-badge&logo=tiktok&logoColor=181818"/>
 </a>
 
-<a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
+<a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 </div>
 
-<br>
-
-<!-- ═══════════════════════════ QUOTE ══════════════════════════ -->
+---
 
 <div align="center">
 
-### ✨ A Little Inspiration
+### ✨ Keep Learning. Keep Building.
 
-*" [YOUR_FAVORITE_QUOTE] "*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=125&section=footer" width="100%"/>
 
-</div>
-
-<br>
-
-<!-- ═════════════════════════ FOOTER ══════════════════════════ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" width="100%" alt="Pink Waving Footer">
-
-**Thanks for visiting! 💗**
-
-<sub>Made with 💗 and lots of ☕ by [YOUR_NAME]</sub>
+**Made with 💗 by Kavin RB**
 
 </div>
-
-<!--
-**K-IT-TECH/K-IT-TECH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
